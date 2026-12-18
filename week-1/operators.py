@@ -9,11 +9,8 @@ print(a%b) #modulus gives remainder
 print(a**b) #exponentiation gives power 
 
 
-
-
-
 # RELATIONAL OPERATORS / COMPARISON OPERATORS
-a=2
+a= 2
 b= 4
 
 print(a==b) #equal to
@@ -43,7 +40,7 @@ print ("num =" , num )
 
 
 # LOGICAL OPERTOR
-#logical operators are of 3 types : and , or , not 
+#logical operators are of 3 types : and , or ,git  not 
 
 # 1- NOT operator : returns the opposite value of the boolean expression
 a = 50 
@@ -60,3 +57,5 @@ print("AND operator :" , val1 and val2) # gives True if both the values are True
 # 3- OR operator : returns True if any one of the values is True else returns False
 
 print("OR operator :" , val1 or val2) # gives True if any one of the values is True else gives False
+
+
