@@ -88,9 +88,7 @@ print(Dictionary)
 #Prac2: WAP to enter marks of 3 subjects from the user and store them in a dictionary. 
 # Start with an empty dictionary & add one by one. Use subject name as key & marks as value.
 
-Marksheet={
-
-}
+Marksheet = {}
 Marksheet["Maths"]=float(input("Your marks in Maths:"))
 Marksheet["Physics"]=float(input("Your marks in Physics:"))
 Marksheet["Chemistry"]=float(input("Your marks in Chemistry:"))
