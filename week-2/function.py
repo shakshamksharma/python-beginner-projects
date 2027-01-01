@@ -113,3 +113,35 @@ def update_count():
 
 update_count()
 print("Updated count:", count)
+
+
+#Practice questions ---------------------
+
+#pq 1= waf to print the length of a list (list is the parameter)
+def length_of_list(list):
+    print(len(list))
+numbers=[1,2,3,6,5,8,7]
+length_of_list(numbers)
+
+#pq 2- waf to print elements of a list in a single line (list is the parameter )
+def line(list):
+    for item in list:
+        print(item, end=' ')
+line(numbers)
+print("\n")
+
+#pq 3- waf to find the factorial of n (n is the parameter)
+def factorial(n):
+    fact = 1
+    for i in range(1, n + 1):
+        fact *= i
+    return fact
+n=int(input("Enter a number to find its factorial: "))
+print("The factorial of", n, "is", factorial(n))
+
+#pq 4- waf to convert USD to INR
+def usd_to_inr(usd):
+    inr = usd * 93.82
+    return inr
+usd = float(input("Enter amount in USD: "))
+print("Amount in INR:", usd_to_inr(usd))
